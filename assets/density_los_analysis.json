@@ -1,0 +1,23 @@
+{
+  "density_analysis": {
+    "cell_size_m": 20.0,
+    "grid_shape": [
+      150,
+      150
+    ],
+    "mean_density": 0.2033793330192566,
+    "max_density": 1.0,
+    "correlation_with_los": -0.2988316166141137,
+    "correlation_pvalue": 8.637848195501737e-66
+  },
+  "los_by_density": {
+    "los_mean_density": 0.022797012701630592,
+    "nlos_mean_density": 0.268083393573761,
+    "n_los": 417,
+    "n_nlos": 2723
+  },
+  "recommended_parameters": {
+    "global_shadowing_sigma_db": 12.0,
+    "alpha_density_db": 15.0
+  }
+}

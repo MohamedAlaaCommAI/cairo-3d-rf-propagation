@@ -1,0 +1,50 @@
+================================================================================
+PROPAGATION MODEL ANALYSIS SUMMARY
+================================================================================
+
+LOCATION: Tahrir Square, Cairo, Egypt
+FREQUENCY: 2100.0 MHz
+TX POWER: 43.0 dBm
+TX HEIGHT: 15.0 m
+RX HEIGHT: 1.5 m
+TOTAL RECEIVERS: 3,140
+
+--------------------------------------------------------------------------------
+MODEL COMPARISON:
+--------------------------------------------------------------------------------
+
+
+FSPL:
+  Mean RX Power:       -36.18 dBm
+  Std Deviation:         4.21 dB
+  Minimum:            -40.48 dBm
+  Maximum:            -14.68 dBm
+  Coverage (≥-110):    100.0%
+
+Log-Distance:
+  Mean RX Power:       -52.68 dBm
+  Std Deviation:        11.92 dB
+  Minimum:            -93.34 dBm
+  Maximum:              1.90 dBm
+  Coverage (≥-110):    100.0%
+
+Okumura-Hata:
+  Mean RX Power:       -78.92 dBm
+  Std Deviation:         0.87 dB
+  Minimum:            -81.38 dBm
+  Maximum:            -78.44 dBm
+  Coverage (≥-110):    100.0%
+
+COST 231 Hata:
+  Mean RX Power:       -84.39 dBm
+  Std Deviation:         0.87 dB
+  Minimum:            -86.85 dBm
+  Maximum:            -83.90 dBm
+  Coverage (≥-110):    100.0%
+
+⭐ HYBRID (Building-Aware):
+  Mean RX Power:      -113.48 dBm
+  Std Deviation:        18.08 dB
+  Minimum:           -174.60 dBm
+  Maximum:            -66.94 dBm
+  Coverage (≥-110):     32.9%

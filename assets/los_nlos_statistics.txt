@@ -1,0 +1,25 @@
+================================================================================
+LOS vs NLOS STATISTICS
+================================================================================
+
+Total Receivers: 3,140
+LOS Points:       417 (13.3%)
+NLOS Points:      2,723 (86.7%)
+
+--------------------------------------------------------------------------------
+HYBRID MODEL RESULTS:
+--------------------------------------------------------------------------------
+
+LOS Regions:
+  Mean Path Loss:      138.32 dB
+  Mean RX Power:      -78.32 dBm
+  Building Penalty:  0.00 dB
+  Coverage:           100.0%
+
+NLOS Regions:
+  Mean Path Loss:      178.86 dB
+  Mean RX Power:      -118.86 dBm
+  Building Penalty:  37.38 dB
+  Coverage:           22.6%
+
+Difference (NLOS - LOS): 40.54 dB

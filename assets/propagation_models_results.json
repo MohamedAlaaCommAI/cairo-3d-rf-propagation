@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "location": "Tahrir Square, Cairo, Egypt",
+    "frequency_mhz": 2100.0,
+    "tx_power_dbm": 43.0,
+    "tx_height_m": 15.0,
+    "rx_height_m": 1.5,
+    "n_receivers": 3140,
+    "n_los": 417,
+    "n_nlos": 2723,
+    "pct_los": 13.280254777070065,
+    "coverage_threshold_dbm": -110
+  },
+  "models": {
+    "FSPL": {
+      "path_loss_mean_db": 96.18358982129308,
+      "path_loss_std_db": 4.206307997252594,
+      "received_power_mean_dbm": -36.18358982129308,
+      "received_power_std_dbm": 4.206307997252594,
+      "coverage_pct": 100.0
+    },
+    "Log-Dist": {
+      "path_loss_mean_db": 112.67718479019452,
+      "path_loss_std_db": 11.921063532518364,
+      "received_power_mean_dbm": -52.67718479019453,
+      "received_power_std_dbm": 11.921063532518366,
+      "coverage_pct": 100.0
+    },
+    "Okumura": {
+      "path_loss_mean_db": 138.92189548693344,
+      "path_loss_std_db": 0.8662480785876702,
+      "received_power_mean_dbm": -78.92189548693345,
+      "received_power_std_dbm": 0.8662480785876702,
+      "coverage_pct": 100.0
+    },
+    "COST231": {
+      "path_loss_mean_db": 144.38587282817394,
+      "path_loss_std_db": 0.8662480785876702,
+      "received_power_mean_dbm": -84.38587282817397,
+      "received_power_std_dbm": 0.8662480785876702,
+      "coverage_pct": 100.0
+    },
+    "Hybrid\u2b50": {
+      "path_loss_mean_db": 173.47664350059128,
+      "path_loss_std_db": 18.077156753142198,
+      "received_power_mean_dbm": -113.47664350059127,
+      "received_power_std_dbm": 18.077156753142198,
+      "coverage_pct": 32.86624203821656
+    }
+  },
+  "comparison": {
+    "los_vs_nlos": {
+      "hybrid_los_mean_db": 138.32384996874023,
+      "hybrid_nlos_mean_db": 178.85993946195074,
+      "difference_db": 40.53608949321051,
+      "building_penalty_mean_db": 32.41928870130226
+    }
+  }
+}
